@@ -1,65 +1,95 @@
-import Image from "next/image";
 
-export default function Home() {
+import Link from 'next/link';
+
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="bg-gray-800 text-gray-200">
+      {/* Hero Section */}
+      <div className="bg-gray-900 text-white">
+        <div className="container mx-auto px-6 py-24 flex flex-col items-center text-center">
+          <h1 className="text-5xl font-extrabold mb-4">Bienvenue chez Krishna</h1>
+          <p className="text-xl mb-8 max-w-2xl">
+            Découvrez nos pâtisseries artisanales, préparées avec amour et des ingrédients de la plus haute qualité. Chaque bouchée est une célébration de saveurs.
           </p>
+          <Link href="/produits" className="bg-white text-gray-900 font-bold py-3 px-8 rounded-full uppercase hover:bg-gray-200 transition duration-300">
+            Voir nos créations
+          </Link>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </div>
+
+      {/* Best Sellers Section */}
+      <div className="py-16">
+        <div className="container mx-auto px-6">
+          <h2 className="text-3xl font-bold text-center mb-12 text-white">Nos Incontournables</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Product 1 */}
+            <div className="bg-gray-700 rounded-lg shadow-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gâteau au chocolat" className="w-full h-64 object-cover"/>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 text-white">Gâteau au Chocolat</h3>
+                <p className="text-gray-400 mb-4">Un classique indémodable pour tous les amateurs de chocolat.</p>
+                <Link href="/produits" className="text-white font-semibold hover:underline">Découvrir</Link>
+              </div>
+            </div>
+            {/* Product 2 */}
+            <div className="bg-gray-700 rounded-lg shadow-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cupcakes variés" className="w-full h-64 object-cover"/>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 text-white">Cupcakes Variés</h3>
+                <p className="text-gray-400 mb-4">Une sélection de cupcakes colorés et savoureux pour toutes les occasions.</p>
+                <Link href="/produits" className="text-white font-semibold hover:underline">Découvrir</Link>
+              </div>
+            </div>
+            {/* Product 3 */}
+            <div className="bg-gray-700 rounded-lg shadow-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Macarons" className="w-full h-64 object-cover"/>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 text-white">Macarons Assortis</h3>
+                <p className="text-gray-400 mb-4">Laissez-vous tenter par la finesse et la délicatesse de nos macarons.</p>
+                <Link href="/produits" className="text-white font-semibold hover:underline">Découvrir</Link>
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
+      </div>
+
+      {/* About Us Section */}
+      <div className="bg-gray-900 text-white">
+        <div className="container mx-auto px-6 py-16 flex flex-col md:flex-row items-center">
+          <div className="md:w-1/2 mb-8 md:mb-0">
+            <img src="https://plus.unsplash.com/premium_photo-1663852297514-24231b53888e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pâtissier" className="rounded-lg shadow-2xl"/>
+          </div>
+          <div className="md:w-1/2 md:pl-12 text-center md:text-left">
+            <h2 className="text-3xl font-bold mb-4">Notre Passion, Votre Plaisir</h2>
+            <p className="mb-6">
+              Chez Krishna, nous croyons que la pâtisserie est un art. C'est pourquoi nous sélectionnons rigoureusement nos ingrédients et mettons tout notre savoir-faire en œuvre pour vous offrir des moments de pur bonheur gustatif. Notre équipe de pâtissiers passionnés travaille chaque jour pour innover et vous surprendre.
+            </p>
+            <a href="https://wa.me/+243998525877" target="_blank" rel="noopener noreferrer" className="bg-white text-gray-900 font-bold py-3 px-8 rounded-full uppercase hover:bg-gray-200 transition duration-300">
+              Contactez-nous
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action Section */}
+      <div className="bg-gray-800 py-16">
+        <div className="container mx-auto px-6 text-center">
+          <h2 className="text-3xl font-bold text-white mb-4">Prêt à commander?</h2>
+          <p className="text-xl mb-8 max-w-2xl mx-auto">
+            N'attendez plus pour savourer nos délices. Commandez en ligne dès maintenant et régalez-vous !
+          </p>
+          <Link href="/produits" className="bg-white text-gray-900 font-bold py-3 px-8 rounded-full uppercase hover:bg-gray-200 transition duration-300">
+            Commander maintenant
+          </Link>
+        </div>
+      </div>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-8">
+        <div className="container mx-auto px-6 text-center">
+          <p>&copy; 2024 Krishna. Tous droits réservés.</p>
+        </div>
+      </footer>
     </div>
   );
 }

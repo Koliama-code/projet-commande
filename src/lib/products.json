@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Pain simple",
+    "price": 500,
+    "category": "Pains",
+    "image": "https://plus.unsplash.com/premium_photo-1667051493139-514b8a7f7814?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 2,
+    "name": "Pain au lait",
+    "price": 700,
+    "category": "Pains",
+    "image": "https://images.unsplash.com/photo-1608198093002-ad42997459a2?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+    {
+    "id": 3,
+    "name": "Croissant",
+    "price": 600,
+    "category": "Viennoiseries",
+    "image": "https://images.unsplash.com/photo-1587590227264-9ac54802f309?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 4,
+    "name": "Beignet",
+    "price": 300,
+    "category": "Viennoiseries",
+    "image": "https://plus.unsplash.com/premium_photo-1698677463529-6889c25679a9?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 5,
+    "name": "Gâteau d'Anniversaire",
+    "price": 15000,
+    "category": "Gâteaux",
+    "image": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=1950&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+  {
+    "id": 6,
+    "name": "Gâteau de Mariage",
+    "price": 50000,
+    "category": "Gâteaux",
+    "image": "https://images.unsplash.com/photo-1594224397883-921c5f340359?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  },
+    {
+    "id": 7,
+    "name": "Gâteau simple",
+    "price": 10000,
+    "category": "Gâteaux",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=1987&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+]
